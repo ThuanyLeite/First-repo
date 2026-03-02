@@ -1,0 +1,190 @@
+body {
+  background-color: bisque;
+  font-size: medium;
+  padding-top: 5px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  margin: 1rem auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+p {
+  font-size: medium;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+
+h2 {
+  font-size: medium;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+a {
+  color: brown;
+  font-weight: bold;
+  padding-top: 4px;
+  cursor: pointer;
+}
+
+a:hover {
+  color: plum;
+  transition-delay: 0.15s;
+  
+}
+
+
+#fuba {
+  height: auto;
+  width: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+#home {
+  position: fixed;
+  bottom: 20px;   
+  right: 20px;    
+  background-color: brown;
+  padding: 10px 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  z-index: 999;
+}
+
+#home a {
+  color: bisque;
+  text-decoration: none;
+}
+
+#menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: bisque;
+  padding: 10px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  z-index: 999;
+}
+
+#menu a {
+  color: brown;
+  text-decoration: none;
+  
+}
+
+.link {
+  background-color: brown;
+  display: inline-block;
+  padding: 5px;
+  color: bisque;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+
+.tabela-container {
+  overflow-x: auto;
+  margin-top: 10px;
+}
+
+.tabela-horario {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.tabela-horario th {
+  background-color: brown;
+  color: bisque;
+  padding: 5px;
+  font-size: 16px;
+  border: 1px solid #8b5a2b;
+}
+
+.tabela-horario td {
+  padding: 5px;
+  background-color: #fff1d6;
+  border: 1px solid #d2b48c;
+  font-size: 15px;
+}
+
+
+.tabela-horario tr:nth-child(even) td {
+  background-color: #f2d9b8;
+}
+
+.tabela-horario tr:hover td {
+  background-color: #e6c49f;
+  transition: 0.2s;
+}
+
+#horario h2 {
+  font-family: Arial, sans-serif;
+  color: bisque;
+  margin-bottom: 5px;
+}
+
+.meublog {
+  width: 500px;
+  background-color: lightsalmon;
+  border-radius: 10px;
+  padding: 50px;
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.3);
+  text-align: center;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  }
+
+#fotominha {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: auto;
+}
+
+.disciplinas {
+    cursor: pointer;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.footer {
+  margin-top: 20px;
+  font-size: 15px;
+  color: brown;
+  font-weight: bold;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  background-color: rgba(157, 70, 68, 0.392);
+  display: inline-block;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.contactos{
+  background-color: rgba(107, 24, 22, 0.392);
+  border-radius: 20px;
+  color: black;
+  font-weight: bold;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+ }
+
+
+@media(max-width: 500px) {
+  body {
+    background-color: lightcoral;
+    margin: auto;
+  }
+
+  #menu {
+    background-color: lightcoral;
+    margin: auto;
+  }
+}
