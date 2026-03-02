@@ -1,1 +1,434 @@
 #Low-code Outsystems
+
+function getRandomInt(max) {
+  return Math.floor(Math.random() * max);
+}
+
+// //p13
+// //declarar variáveis
+// // let myLuckyNumber = 16;
+// // let myName = 'Sara';
+
+// // alert('o meu nome é '+myName+ ' e o meu número preferido é o '+myLuckyNumber);
+
+// //pp 24
+// const MESSAGE = ' TASTE THE RAINBOW  ';
+
+// let whisper = MESSAGE.toLowerCase().trim();
+// alert(whisper)
+
+// //pp25: ex extra
+// let fullName = 'Thuany Leite';
+
+// //verificar onde fazer o corte//
+// let cutindex = fullName.indexOf(' ');
+
+// // metodo slice, partir o primeiro nome
+// let firstName = fullName.slice(0, cutindex);
+// alert(firstName);
+
+// // partir o sobrenome
+// let lastName = fullName.slice(cutindex+1);
+// alert(lastName);
+
+
+// const word = 'skateboard';
+//verificar onde fazer o corte//replace: substituir parte da string por outra
+// let facialHair = word.slice(5,10).replace('o', 'e');
+// alert(facialHair);
+
+// const word = 'skateboard';
+// alert(word.slice(5).replace('o', 'e'))
+
+// const word = 'skateboard';
+// let facialHair = word.slice(5,10).replace('o', 'e');
+// alert(facialHair)
+
+
+// let firstName = prompt('qual é o seu primeiro nome?');
+// let lastName = prompt('qual é o seu sobrenome?');
+// alert('olá '+ firstName + ' ' + lastName)
+
+
+
+// let weekday = prompt('qual é o dia da semana?').toLowerCase().trim();
+// if (weekday == 'segunda'|| weekday == 'segunda-feira') {
+//   alert('força para semana!');
+// }else if (weekday == 'quarta'|| weekday == 'quarta-feira') {
+//   alert('chegamos ao meio da semana');
+// } else{
+//   alert('ja faltou mais para o fim de semana')
+// }
+
+//if/else: validar se número é par ou impar e informar
+//se for par
+// if (number % 2 == 0) {
+//   alert("número par");
+// } else {
+//   //se for impar
+//   alert("número impar");
+// }
+
+// let weekday = prompt('qual é o dia da semana?').toLowerCase().trim();
+// switch (weekday) {
+//   case 'segunda':
+//   case 'segunda-feira':
+//     alert('é segunda');
+//     break;
+//   case 'terça':
+//   case 'terça-feira': 
+//     alert('é terça');
+//     break;
+//   case 'quarta':
+//   case 'quarta-feira':
+//     alert('é quarta');
+//     break;
+//   case 'quinta':
+//   case 'quinta-feira':
+//     alert('é quinta');
+//     break;  
+//   case 'sexta':
+//   case 'sexta-feira':
+//     alert('é sexta');
+//     break;
+//   case 'sábado':
+//   case 'domingo':
+//     alert('é final de semana');
+//     break;
+//   default:
+//     alert('dia inválido');
+//     break;
+// }
+
+// let nota = prompt('qual é a sua nota?');
+// if (nota >= 80) {
+//   alert('Aprovado com Distinção');
+// } else if (nota >= 50 && nota < 80) {
+//   alert('Aprovado');
+// } else {
+//   alert('Reprovado');
+// }
+
+
+// let username = prompt('Qual é o seu nome?');
+// let userage = prompt('Qual é a sua idade?');
+
+// if (userage >= 18) {
+//   alert(username + ' Acesso permitido');
+
+//   let result = prompt(' Clique 1 para ver saldo. \n Clique 2 para fazer Levantamento. \n Clique 3 para depositar dinheiro.');
+
+//   switch (result) {
+//     case '1':
+//       alert('O seu saldo é de 1000€');
+//       break;
+
+//     case '2':
+//       let amount = prompt('Quanto deseja levantar?');
+//       alert(10000 - amount);
+//       alert('Levantamento efetuado!');
+//       break;
+
+//     case '3':
+//       let deposit = prompt('Quanto deseja depositar?');
+//       if (deposit >= 600) {
+//         alert('Depósito de 600€ efectuado!');
+//       } else {
+//         alert('Acesso negado');
+//       }
+//       break;
+//   }
+
+// } else {
+//   alert('Acesso negado. Menores de 18 anos não podem continuar.');
+// }
+
+
+// let userName = prompt("qual é o seu nome?");
+// let userAge = prompt("qual é a sua idade?");
+ 
+// if (userAge > 17) {
+//   //bloco de código para a condição maiores de idade
+//   alert(userName + " tens acesso");
+ 
+//   //perguntar ao user maior de idade que operação ele quer
+//   let option = prompt(
+//     "que operação pretende efectuar? \n 1-ver saldo \n 2-Fazer Levantamentos \n 3-depositar dinheiro",
+//   );
+ 
+//   switch (option) {
+//     case "1":
+//       alert(userName + " tens 10.000 de euros");
+//       break;
+//     case "2":
+//       let value = prompt("quanto quer levantar?");
+//       alert(
+//         "levantou " + value + " ,tem disponível " + parseInt(10000 - value),
+//       );
+//       break;
+//     case "3":
+//       alert("depósito de 600euros efectuado!");
+//       break;
+//     default:
+//       alert("Opção inválida");
+//   }
+// } else {
+//   alert(userName + " lamento mas não tens acesso a esta funcionalidade");
+// }
+
+
+// let firstnumber = prompt('Digite o primeiro número:')
+// let secondnumber = prompt('Digite o segundo número:')
+// let operation = prompt('Digite a operação desejada:\nSomar + \nDiminuir - \nMultiplicar * \nDividir / ');
+
+// switch (operation) {
+//   case '+':
+//     alert('Resultado: ' + (Number(firstnumber) + Number(secondnumber)));
+//     break;
+
+//   case '-':
+//     alert('Resultado: ' + (Number(firstnumber) - Number(secondnumber)));
+//     break;  
+
+//   case '*':
+//     alert('Resultado: ' + (Number(firstnumber) * Number(secondnumber)));
+//     break;
+
+//   case '/':
+//     alert('Resultado: ' + (Number(firstnumber) / Number(secondnumber)));
+//     break;
+
+//   default:
+//     alert('Operação inválida');
+//     break;
+// }
+
+
+// let aluno1 = 'Maria Cardoso';
+// let aluno2 = 'João Silva';
+// let aluno3 = 'Ana Santos';
+
+//arrays strings
+// let alunos = ['Maria Cardoso', 'João Silva', 'Ana Santos'];
+
+//arrays numeros
+// let notas = [20,15,9];
+
+//arrays varios tipos de dados
+// let midexdArrary = ['Cesae', 15, true];
+
+// alert('Formando: ' + alunos[2] + ' Tem nota: ' + notas[0]);
+
+// //professora
+// alert(alunos[2])
+ 
+// alert(`a aluna ${alunos[2]} tem nota ${notas[2]}`);
+
+// alunos[1] = 'Bruno Silva';
+// alert(alunos);
+
+//perguntar qual index quer alterar
+
+// let index = prompt('Qual index quer alterar?');
+// let newName = prompt('Qual é o novo nome?');
+
+//alterar no array o nome do aluno no index escolhido
+// alunos.push[index] = newName;
+
+//adiciona nova string ao array no fim
+// alunos.push('Bruno Silva');
+
+//mostrar o array atualizado
+// alert(alunos);
+
+// alunos.pop();
+// alunos.shift();
+
+//pop remove do fim
+//shift remove do início
+//unshift adiciona no início
+ 
+// let planetas = ['Mercúrio', 'Vênus', 'Terra', 'Mart', 'Júpiter', 'Saturno', 'Urano', 'Neptuno', 'Plutão'];
+// let novoplaneta = prompt('Qual é o nome do novo planeta?');
+
+// planetas.unshift(novoplaneta);
+// planetas[3] = 'Marte';
+// planetas.pop();
+// console.log(planetas);
+
+// let courses = [
+//   ['CSS', 'HTML'], 
+//   'base de dados', 
+//   ['funçoes', 'tipo de dados', 'ciclos']
+// ];
+
+// alert(courses[1])
+
+// const airplaneSeats= [
+//   ['Ruth', 'Anthony', 'Stevie'],
+//   ['Amelia', 'Pedro', 'Maya'],
+//   ['Xavier', 'Ananya', 'Luis'],
+//   ['Luke', null, 'Deniz'],
+//   ['Rin', 'Sakura', 'Francisco'],
+// ];
+
+// airplaneSeats[3][1] = 'Thuany';
+// console.log(airplaneSeats);
+
+// let meals = [
+//   "Arroz e feijão",
+//   "lasanha",
+//   "ramen",
+//   "pizza",
+//   "salada de feijão frade",
+//   "francesinha",
+// ];
+
+//todos os dias menu diferente e tenho um desconto.
+//index aleatorio para escolher o menu do dia
+
+
+// alert('O prato do dia é: ' + meals[getRandomInt(meals.length)]);
+
+// let frutas = ['maçã', 'banana', 'laranja', 'uva', 'abacaxi'];
+// let frutafavorita = prompt('Qual é a sua fruta favorita?')
+// frutas.push(frutafavorita);
+// console.log(frutas.length);
+// alert('A fruta do dia é: ' + frutas[getRandomInt(frutas.length)]);
+// frutafavorita = prompt('Qual é a sua fruta favorita?'); 
+// while (frutafavorita.toLowerCase() !== 'sair') {
+//   frutas.push(frutafavorita);
+// }
+
+// let numeros = [10, 20, 30];
+// numeros.unshift(0);
+// numeros.pop();
+// numeros.push(40);
+// alert(numeros);
+
+// let sum = 0;
+// for (let i = 0; i < numeros.length; i++) {
+//   sum += numeros[i];
+  
+// } 
+
+// let media = sum / numeros.length;
+// console.log('A soma dos números é: ' + sum + ' e a média é: ' + media);
+
+// let cores = ['vermelho', 'azul', 'verde', 'amarelo'];
+// cores[1] = 'roxo';
+// alert(cores[0] + ' ' + cores[3]);
+
+// let produtos = ['telemovel', 'tablet', 'pc', 'monitor'];
+// if (produtos.includes('pc')) {
+//   console.log('Tem pc');
+// } else {
+//   console.log('Não tem pc');
+// } 
+
+
+// numero aleatorio de 1 a 10.
+// alert(getRandomInt(10) + 1);
+
+// let numero = getRandomInt(10) + 1;
+
+// if (numero >= 0 && numero <= 3) {
+//   console.log('Número baixo: ' + numero);
+  
+// } else if (numero >= 4 && numero <= 7) {
+//   console.log('Número médio: ' + numero);
+
+// } else {
+//   console.log('Número alto: ' + numero);
+// }
+
+
+//object literal
+//  let course = {
+//   cname: 'Programador Low-code',
+//   responsible: 'Inês Castro',
+//   hours: 1100,
+//   modules: ['Programação', 'Algoritimia', 'Ingles'],
+//  }
+
+//reasign value
+
+// course.hours = 1150;
+//perguntar ao utilizador o modulo a acrescentar
+// let newmodule = prompt('Qual é o novo módulo a acrescentar?');
+//   course.modules.push(newmodule);
+//   console.log(course.modules);
+//   alert(course.modules);
+
+ //chamar pelos dados dentro de um objecto
+//  alert('O curso ' + course.cname + ' tem ' + course.hours + ' horas e é ministrado por ' + course.responsible +
+// ' e o módulo mais importante é ' + course.modules[1]);
+
+//criar objeto produto com nome, instock verdadeiro, preco com valor 1.99 cores com arrawy vermelho azul e verde e imprime na consola os seguintes valores: Price Cor Verde, inflação chegou muda valor para 2.55
+
+// let produto = {
+//   nome: 'Computador Gamer',
+//   instock: true,
+//   preco: 1.99,
+//   cores: ['vermelho', 'azul', 'verde']
+// }
+
+// console.log(produto);
+// funcionou com apenas virgula sem espaço após.
+// console.log(produto.preco,produto.cores[2]);
+// console.log('Preço: ' + produto.preco + ', Cor: ' + produto.cores[2]);
+// alert('Preço: ' + produto.preco + ', Cor: ' + produto.cores[2]);
+
+// produto.preco = 2.55;
+
+// console.log('Preço após inflação: ' + produto.preco);
+
+// let pass = prompt('Digite o codigo secreto');
+// let secretpass = '1234';
+
+// while (pass !== secretpass) {
+//   pass = prompt('Digite o código secreto');
+// }
+
+// alert('Codigo secreto correto!');
+
+// let pass = prompt('Insira uma pass com pelo menos 4 caracteres:');
+
+// while (pass.length <4) {
+//   pass = prompt('A pass deve conter pelo menos 4 caracteres. Insira novamente:');
+// }
+
+// alert('Pass válida!');
+
+//Sempre que erra, mostra "Palavra-passe errada, tenta novamente";
+
+// let pass = prompt('Digite o codigo secreto');
+// const secretpass = 'segredo123';
+// let tentativas = 0;
+
+//   while (tentativas < 2) {
+    
+//     if (pass === secretpass) {
+//       alert("Login efetuado!");
+//       break;
+//     }
+//     tentativas++;
+//     pass = prompt("Palavra-passe errada, tenta novamente");
+//   }
+//   if (tentativas === 2) {
+//     alert("Bloqueado após 3 tentativas.");
+//   }
+  
+ 
+let compras = ['leite', 'pão', 'ovos'];
+let item = prompt('Digite um item para adicionar à lista de compras:');
+let variante = 'código'
+
+while (variante === 'código') {
+  item = prompt('Digite um item para adicionar à lista de compras ou digite "sair" para finalizar:');
+  if (item === 'sair') {
+    break;
+  }
+  compras.push(item);
+    }
+  alert('Lista de compras atualizada: ' + compras.join(', '));
