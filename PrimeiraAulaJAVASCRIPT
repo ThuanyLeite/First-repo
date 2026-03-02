@@ -1,0 +1,53 @@
+//primeira linha de código JS
+// let firstCode = "hello world";
+// let className = "Low Code";
+// let number = 9;
+
+// //reassignar um novo valor à variável
+// className = "Design UI/UX";
+
+// //concatenar variáveis
+// alert(className+': '+firstCode+'!');
+
+// number = 8;
+
+// // forma alternativa de concatenar variáveis
+// alert(`A turma é ${className}: ${firstCode}! O número é ${number}.`)
+
+//if/else: validar se número é par ou impar e informar
+//se for par
+// if (number % 2 == 0) {
+//   alert("número par");
+// } else {
+//   //se for impar
+//   alert("número impar");
+// }
+
+// //comparação == e ===
+// // let number1 = 16;
+// // let number2= '16';
+
+// // alert(number1 === number2)
+
+// let firstName = "Thuany";
+// let lastName = "Leite";
+
+// // alert('olá ' +firstName+' '+lastName[0]+'.');
+// alert(firstName.toUpperCase().trim())
+
+
+// alert(hello) //variável não declarada, erro de referência
+
+// let hello = null;
+// alert(hello) //variável declarada, mas sem valor, retorna null
+
+// alert('ola sou um alerta!')
+
+// //console.log('ola sou um log!') nao manda alerta mas manda no CONSOLE DO BROWSER, usado para debuggar o código, verificar se as variáveis estão com os valores corretos, etc
+// console.log('estou loggado na consola e sou amigo dos programadores!')
+
+//perguntar algo ao user
+// let username = prompt('qual é o seu nome?')
+// console.log('olá programador ', username)
+
+
